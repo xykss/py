@@ -1,2 +1,2 @@
 ADD ME ON DISCORD XD
-switchxy_
+swittchxy_
